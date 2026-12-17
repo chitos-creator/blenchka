@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <title>I’m Blenchka · monograma</title>
+  <!-- Sello de casa de costura -->
+  <circle cx="120" cy="120" r="111" fill="#fff" stroke="#111" stroke-width="2.4"/>
+  <circle cx="120" cy="120" r="103" fill="none" stroke="#111" stroke-width="1"/>
+
+  <!-- B de estilo Didone dibujada a mano: asta gruesa, perfiles finos -->
+  <g transform="translate(119 120) scale(.74) translate(-101 -120)">
+    <path fill="#111" fill-rule="evenodd" d="
+      M20 30 L112 30 C150 30 167 51 167 76 C167 97 152 111 128 116 C162 121 181 143 181 170 C181 197 159 210 116 210 L20 210 L20 206.5 C34 206.5 40 204 40 196 L40 44 C40 36 34 33.5 20 33.5 Z
+      M71 34 L106 34 C126 34 135 50 135 74 C135 98 124 112 104 112 L71 112 Z
+      M71 118 L110 118 C137 118 147 142 147 165 C147 191 136 206 112 206 L71 206 Z"/>
+  </g>
+
+  <!-- Aguja: pasa por delante de la B, con un halo blanco para que se lea el cruce -->
+  <path d="M66 190 L180 50" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+  <path d="M66 190 L178 52.5" stroke="#111" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M175 54 L183 45 L180.5 57Z" fill="#111"/>
+  <ellipse cx="72" cy="182.5" rx="1.6" ry="5.2" transform="rotate(39 72 182.5)" fill="#fff"/>
+
+  <!-- Hilo rojo que sale del ojo de la aguja y abraza el sello -->
+  <path d="M72 182.5 C54 198 60 214 84 212 C110 210 122 196 146 198 C164 200 174 208 186 204" fill="none" stroke="#b3261e" stroke-width="2" stroke-linecap="round"/>
+</svg>

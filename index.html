@@ -4,114 +4,183 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>I'm Blenchka — Your Personal Designer</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 80'%3E%3Cpath d='M32 5C16 5 10 18 11 33C12 48 9 62 5 77H19C21 66 21 55 21 44H43C43 55 43 66 45 77H59C55 62 52 48 53 33C54 18 48 5 32 5Z' fill='%23111'/%3E%3Cpath d='M32 14C24 14 20.5 22 20.5 32C20.5 43 25 53 32 55C39 53 43.5 43 43.5 32C43.5 22 40 14 32 14Z' fill='%23fff' stroke='%23111' stroke-width='1.3'/%3E%3Cpath d='M19.5 33C18 19 27 10 40 13C45 15 46 20 45 26C41 19 34 18 27 21C23 24 21 28 19.5 33Z' fill='%23111'/%3E%3Cpath d='M23.5 33Q26.8 30.6 30 32.6Q26.8 34.2 23.5 33ZM34 32.6Q37.2 30.6 40.5 33Q37.2 34.2 34 32.6ZM28 48Q30 46.6 32 47.4Q34 46.6 36 48Q32 50.8 28 48Z' fill='%23111'/%3E%3C/svg%3E">
-  <meta name="description" content="Diseña tu propia ropa: elige prenda, color, añade texto e imágenes y pídela.">
+  <link rel="icon" type="image/svg+xml" href="img/blenchka-monograma.svg">
+  <meta name="description" content="I'm Blenchka, your personal designer: diseña tu propia ropa y recíbela en casa.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Pacifico&family=Permanent+Marker&family=Playfair+Display:wght@700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Inter:wght@300;400;500;600&family=Pacifico&family=Permanent+Marker&family=Playfair+Display:wght@700&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Boceto de Blenchka: cara en blanco y negro, rasgos alargados, pelo oscuro -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="blenchka-face" viewBox="0 0 64 80">
-      <!-- melena larga (detrás) -->
-      <path d="M32 5 C16 5 10 18 11 33 C12 48 9 62 5 77 L19 77 C21 66 21 55 21 44 L43 44 C43 55 43 66 45 77 L59 77 C55 62 52 48 53 33 C54 18 48 5 32 5 Z" fill="#111"/>
-      <!-- cuello alargado -->
-      <path d="M26.5 48 C27 56 26.5 63 24 72 L40 72 C37.5 63 37 56 37.5 48 Z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/>
-      <!-- rostro ovalado y alargado -->
-      <path d="M32 14 C24 14 20.5 22 20.5 32 C20.5 43 25 53 32 55 C39 53 43.5 43 43.5 32 C43.5 22 40 14 32 14 Z" fill="#fff" stroke="#111" stroke-width="1.3"/>
-      <!-- flequillo de lado -->
-      <path d="M19.5 33 C18 19 27 10 40 13 C45 15 46 20 45 26 C41 19 34 18 27 21 C23 24 21 28 19.5 33 Z" fill="#111"/>
-      <!-- cejas finas y largas -->
-      <path d="M23 29.5 Q26.5 27.3 30 28.8 M34 28.8 Q37.5 27.3 41 29.5" fill="none" stroke="#111" stroke-width="1.1" stroke-linecap="round"/>
-      <!-- ojos almendrados -->
-      <path d="M23.5 33 Q26.8 30.6 30 32.6 Q26.8 34.2 23.5 33 Z M34 32.6 Q37.2 30.6 40.5 33 Q37.2 34.2 34 32.6 Z" fill="#111"/>
-      <!-- nariz larga en una línea -->
-      <path d="M32.6 32 C33.4 37 34.4 41 34 43 C33.3 44.2 31.6 44.2 30.6 43.4" fill="none" stroke="#111" stroke-width="1.1" stroke-linecap="round"/>
-      <!-- labios -->
-      <path d="M28 48 Q30 46.6 32 47.4 Q34 46.6 36 48 Q32 50.8 28 48 Z" fill="#111"/>
-    </symbol>
-  </svg>
+
+  <div class="announce">Envío gratis a partir de 50 € · Devoluciones en 30 días</div>
 
   <header class="site-header">
+    <div class="header-left">
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">Menú</button>
+      <nav class="nav-inline" aria-label="Principal">
+        <a href="#coleccion">Colección</a>
+        <a href="#disenar">Personaliza</a>
+        <a href="#estudio">Estudio</a>
+      </nav>
+    </div>
+
     <a href="#inicio" class="logo" aria-label="I'm Blenchka, Your Personal Designer">
-      <svg class="logo-face" aria-hidden="true"><use href="#blenchka-face"/></svg>
+      <img class="logo-face" src="img/blenchka-monograma.svg" alt="" width="44" height="44">
       <span class="logo-text">
         <span class="logo-name">I’m Blenchka</span>
         <span class="logo-tag">Your Personal Designer</span>
       </span>
     </a>
-    <nav>
-      <a href="#catalogo">Catálogo</a>
-      <a href="#disenar">Diseñar</a>
-      <button class="cart-btn" id="openCart" aria-label="Abrir carrito">
-        Carrito <span class="badge" id="cartCount">0</span>
-      </button>
-    </nav>
+
+    <div class="header-right">
+      <button class="cart-btn" id="openCart" aria-label="Abrir cesta">Cesta (<span id="cartCount">0</span>)</button>
+    </div>
   </header>
 
+  <nav class="menu-panel" id="menuPanel" hidden aria-label="Menú">
+    <a href="#coleccion">Colección</a>
+    <a href="#disenar">Personaliza</a>
+    <a href="#estudio">Estudio</a>
+  </nav>
+
   <main>
+    <!-- Portada a pantalla completa -->
     <section class="hero" id="inicio">
-      <div class="hero-text">
-        <p class="eyebrow">Estudio de ropa personalizada</p>
-        <h1>Tu idea,<br>en tu ropa.</h1>
-        <p class="lead">Elige una prenda, escoge el color, añade tus textos e imágenes y recíbela a tu medida. Sin mínimos de pedido.</p>
-        <div class="hero-actions">
-          <a href="#disenar" class="btn btn-primary">Empezar a diseñar</a>
-          <a href="#catalogo" class="btn btn-ghost">Ver prendas</a>
-        </div>
-        <div class="signature">
-          <svg class="signature-face" aria-hidden="true"><use href="#blenchka-face"/></svg>
-          <div>
-            <strong>I’m Blenchka</strong>
-            <span>Your Personal Designer · te acompaño en cada diseño</span>
-          </div>
-        </div>
+      <div class="hero-media" id="heroArt" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="kicker">Colección otoño–invierno 2026</p>
+        <h1>Diseñada<br><em>por ti.</em></h1>
+        <a href="#disenar" class="text-link">Personaliza ahora</a>
       </div>
-      <div class="hero-art" id="heroArt" aria-hidden="true"></div>
     </section>
 
-    <section class="section" id="catalogo">
-      <div class="section-head">
-        <h2>Catálogo</h2>
-        <p>Prendas base de calidad, listas para tu diseño.</p>
-      </div>
-      <div class="catalog" id="catalog"></div>
+    <!-- Categorías -->
+    <nav class="categories" aria-label="Categorías">
+      <button data-customize="camiseta">Camisetas</button>
+      <button data-customize="sudadera">Sudaderas</button>
+      <button data-customize="tote">Bolsas</button>
+      <a href="#disenar">Crea la tuya</a>
+    </nav>
+
+    <!-- Rejilla de productos -->
+    <section class="collection" id="coleccion">
+      <header class="block-head">
+        <h2>Lo más visto</h2>
+        <p>Toca una prenda para personalizarla</p>
+      </header>
+      <div class="grid" id="catalog"></div>
     </section>
 
-    <section class="section" id="disenar">
-      <div class="section-head">
-        <h2>Diseña tu prenda</h2>
-        <p>Arrastra los elementos para colocarlos dentro del área de impresión.</p>
+    <!-- Bloque editorial de marca -->
+    <section class="studio" id="estudio">
+      <div class="studio-art">
+        <img class="studio-photo is-illustration" src="img/blenchka-monograma.svg" alt="Monograma de I’m Blenchka" loading="lazy">
       </div>
+      <div class="studio-copy">
+        <p class="kicker">El estudio</p>
+        <h2>I’m Blenchka,<br><em>your personal designer.</em></h2>
+        <p>Cada prenda empieza con una idea tuya. Yo te ayudo a darle forma: eliges la base, el color y el mensaje, y la preparamos solo para ti. Sin mínimos, sin plantillas repetidas.</p>
+        <a href="#disenar" class="text-link light">Empieza tu diseño</a>
+      </div>
+    </section>
+
+    <!-- Editor -->
+    <section class="designer-section" id="disenar">
+      <header class="block-head">
+        <h2>Personaliza</h2>
+        <p>Tu diseño se convierte en una ficha técnica lista para el taller</p>
+      </header>
 
       <div class="designer">
-        <div class="stage-wrap">
-          <div class="side-toggle" role="tablist">
-            <button class="active" data-side="front" role="tab">Delante</button>
-            <button data-side="back" role="tab">Detrás</button>
-          </div>
-          <svg id="stage" viewBox="0 0 400 440" role="img" aria-label="Vista previa de la prenda"></svg>
-          <p class="hint">Consejo: selecciona un elemento y pulsa <kbd>Supr</kbd> para eliminarlo.</p>
+        <!-- Ficha técnica (tech pack) -->
+        <div class="techpack" id="techpack">
+          <!-- Hoja 1: datos, vistas y elementos -->
+          <article class="tp-sheet">
+            <div class="tp-grid">
+              <div class="tp-cell"><span class="tp-k">Temporada</span>
+                <select class="tp-v" id="tpSeason" aria-label="Temporada">
+                  <option>PV 2027</option><option selected>OI 2027</option><option>PV 2028</option>
+                </select></div>
+              <div class="tp-cell"><span class="tp-k">Ref. estilo</span><span class="tp-v" id="tpRef"></span></div>
+              <div class="tp-cell"><span class="tp-k">Categoría</span><span class="tp-v" id="tpCat"></span></div>
+              <div class="tp-cell tp-wide"><span class="tp-k">Tejido</span><span class="tp-v" id="tpFabric"></span></div>
+              <div class="tp-cell"><span class="tp-k">Fecha</span><span class="tp-v" id="tpDate"></span></div>
+              <div class="tp-cell"><span class="tp-k">Marca</span><span class="tp-v">I’m Blenchka</span></div>
+              <div class="tp-cell tp-wide"><span class="tp-k">Nombre</span>
+                <input class="tp-v" id="tpName" value="Mi diseño" maxlength="40" aria-label="Nombre del diseño"></div>
+              <div class="tp-cell"><span class="tp-k">Color</span><span class="tp-v" id="tpColor"></span></div>
+              <div class="tp-cell"><span class="tp-k">Tallas</span><span class="tp-v" id="tpSizes"></span></div>
+            </div>
+
+            <h3 class="tp-title">Detalles delante y detrás</h3>
+            <div class="tp-views">
+              <figure class="tp-view" data-view="front">
+                <svg id="stageFront" viewBox="-200 0 800 450" role="img" aria-label="Vista delantera de la prenda"></svg>
+                <figcaption>Vista delantera</figcaption>
+              </figure>
+              <figure class="tp-view" data-view="back">
+                <svg id="stageBack" viewBox="-200 0 800 450" role="img" aria-label="Vista trasera de la prenda"></svg>
+                <figcaption>Vista trasera</figcaption>
+              </figure>
+            </div>
+            <p class="hint">Toca una vista para trabajar en ella · arrastra los elementos · <kbd>Supr</kbd> elimina el seleccionado</p>
+
+            <div class="tp-bottom">
+              <div>
+                <h4 class="tp-sub">Referencias de color</h4>
+                <div class="tp-colors" id="tpColors"></div>
+              </div>
+              <div class="tp-elements-wrap">
+                <h4 class="tp-sub">Elementos de diseño</h4>
+                <div class="tp-scroll"><table class="tp-table" id="tpElements"></table></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hoja 2: medidas -->
+          <article class="tp-sheet">
+            <div class="tp-grid tp-grid-mini">
+              <div class="tp-cell"><span class="tp-k">Ref. estilo</span><span class="tp-v" id="tpRef2"></span></div>
+              <div class="tp-cell tp-wide"><span class="tp-k">Nombre</span><span class="tp-v" id="tpName2"></span></div>
+              <div class="tp-cell"><span class="tp-k">Talla pedido</span><span class="tp-v" id="tpSize"></span></div>
+            </div>
+            <h3 class="tp-title">Hoja de medidas (cm)</h3>
+            <div class="tp-spec">
+              <div class="tp-flat" id="tpFlat"></div>
+              <div class="tp-scroll"><table class="tp-table tp-sizes" id="tpSpec"></table></div>
+            </div>
+            <label class="tp-notes">
+              <span class="tp-sub">Notas para el taller</span>
+              <textarea id="tpNotes" rows="3" placeholder="Ej.: lavado previo del tejido, acabado mate de la tinta, embolsado individual…"></textarea>
+            </label>
+          </article>
         </div>
 
-        <div class="panel">
+        <aside class="panel">
           <div class="field">
-            <label>Prenda</label>
+            <span class="label">Trabajar en</span>
+            <div class="side-toggle" role="tablist">
+              <button class="active" data-side="front" role="tab">Delante</button>
+              <button data-side="back" role="tab">Detrás</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="label">Prenda</span>
             <div class="chips" id="productChips"></div>
           </div>
 
           <div class="field">
-            <label>Color <span class="muted" id="colorName"></span></label>
+            <span class="label">Color <span class="muted" id="colorName"></span></span>
             <div class="swatches" id="swatches"></div>
           </div>
 
           <div class="field">
-            <label>Añadir elementos</label>
+            <span class="label">Añadir elementos</span>
             <div class="row">
-              <input type="text" id="newText" placeholder="Escribe tu texto…" maxlength="40">
-              <button class="btn btn-small" id="addText">Añadir texto</button>
+              <input type="text" id="newText" placeholder="Escribe tu texto" maxlength="40" aria-label="Texto nuevo">
+              <button class="btn btn-small" id="addText">Añadir</button>
             </div>
             <label class="upload">
               <input type="file" id="imgUpload" accept="image/*">
@@ -121,14 +190,15 @@
 
           <div class="field edit-box" id="editBox" hidden>
             <div class="edit-head">
-              <strong id="editTitle">Elemento</strong>
-              <button class="link danger" id="deleteEl">Eliminar</button>
+              <span class="label" id="editTitle">Elemento</span>
+              <button class="link" id="deleteEl">Eliminar</button>
             </div>
             <div id="textControls">
-              <input type="text" id="editText" maxlength="40">
+              <input type="text" id="editText" maxlength="40" aria-label="Editar texto">
               <div class="row">
                 <select id="editFont" aria-label="Tipografía">
                   <option value="Bebas Neue">Bebas Neue</option>
+                  <option value="Bodoni Moda">Bodoni</option>
                   <option value="Space Grotesk">Space Grotesk</option>
                   <option value="Playfair Display">Playfair</option>
                   <option value="Pacifico">Pacifico</option>
@@ -137,13 +207,31 @@
                 <input type="color" id="editColor" aria-label="Color del texto">
               </div>
             </div>
+            <label class="range">Técnica
+              <select id="editTech" aria-label="Técnica de estampado">
+                <option>Serigrafía</option>
+                <option>Bordado</option>
+                <option>Impresión digital (DTG)</option>
+                <option>Vinilo textil</option>
+              </select>
+            </label>
             <label class="range">Tamaño <input type="range" id="editSize" min="10" max="160"></label>
             <label class="range">Rotación <input type="range" id="editRot" min="-180" max="180"></label>
           </div>
 
           <div class="field">
-            <label>Talla</label>
+            <span class="label">Talla</span>
             <div class="chips" id="sizeChips"></div>
+            <button class="fit-cta" id="openFit" type="button">
+              <span class="fit-cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+              </span>
+              <span>
+                <strong>¿No estás seguro o segura?</strong>
+                Sube una foto con una prenda similar y Blenchka analizará tus medidas
+              </span>
+            </button>
+            <p class="fit-summary" id="fitSummary" hidden></p>
           </div>
 
           <div class="buy">
@@ -157,29 +245,91 @@
               <strong id="price">0,00 €</strong>
             </div>
           </div>
-          <button class="btn btn-primary btn-block" id="addToCart">Añadir al carrito</button>
-        </div>
+          <button class="btn btn-block" id="addToCart">Añadir a la cesta</button>
+          <button class="btn btn-block btn-outline" id="printPack">Descargar ficha técnica (PDF)</button>
+        </aside>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 I’m Blenchka — Your Personal Designer · Envíos en 3–5 días · Devoluciones 30 días</p>
+    <div class="footer-cols">
+      <div>
+        <span class="label">Ayuda</span>
+        <a href="#disenar">Cómo personalizar</a>
+        <span>Envíos en 3–5 días</span>
+        <span>Devoluciones en 30 días</span>
+      </div>
+      <div>
+        <span class="label">Blenchka</span>
+        <a href="#estudio">El estudio</a>
+        <a href="#coleccion">Colección</a>
+      </div>
+      <form class="newsletter" id="newsletter">
+        <span class="label">Newsletter</span>
+        <p>Novedades y lanzamientos, sin spam.</p>
+        <div class="row">
+          <input type="email" placeholder="Tu email" aria-label="Email" required>
+          <button class="btn btn-small" type="submit">Suscribirme</button>
+        </div>
+      </form>
+    </div>
+    <div class="footer-brand">
+      <img class="logo-face" src="img/blenchka-monograma.svg" alt="" width="44" height="44">
+      <span>© 2026 I’m Blenchka — Your Personal Designer</span>
+    </div>
   </footer>
 
-  <!-- Carrito -->
+  <!-- Cesta -->
   <div class="overlay" id="overlay" hidden></div>
-  <aside class="drawer" id="drawer" aria-label="Carrito" aria-hidden="true">
+  <aside class="drawer" id="drawer" aria-label="Cesta" aria-hidden="true">
     <div class="drawer-head">
-      <h3>Tu carrito</h3>
-      <button class="link" id="closeCart" aria-label="Cerrar">✕</button>
+      <span class="label">Cesta</span>
+      <button class="link" id="closeCart" aria-label="Cerrar">Cerrar</button>
     </div>
     <div class="drawer-body" id="cartItems"></div>
     <div class="drawer-foot">
       <div class="total"><span>Total</span><strong id="cartTotal">0,00 €</strong></div>
-      <button class="btn btn-primary btn-block" id="checkout">Finalizar pedido</button>
+      <button class="btn btn-block" id="checkout">Finalizar pedido</button>
     </div>
   </aside>
+
+  <!-- Análisis de medidas a partir de una foto -->
+  <dialog class="fit-dialog" id="fitDialog" aria-labelledby="fitTitle">
+    <div class="fit-head">
+      <div>
+        <span class="fit-k">Blenchka · guía de tallas</span>
+        <h3 id="fitTitle">Analiza tus medidas</h3>
+      </div>
+      <button class="link" id="fitClose" type="button">Cerrar</button>
+    </div>
+
+    <div class="fit-intro" id="fitIntro">
+      <ol class="fit-tips">
+        <li><strong>Elige una prenda que te quede bien</strong> y extiéndela bien lisa sobre el suelo o una mesa.</li>
+        <li><strong>Pon un folio A4 al lado</strong>: nos sirve de regla para calcular los centímetros.</li>
+        <li><strong>Haz la foto desde arriba</strong>, con la prenda y el folio completos.</li>
+      </ol>
+      <label class="btn fit-upload">
+        <input type="file" id="fitUpload" accept="image/*">
+        Subir foto
+      </label>
+      <p class="fit-privacy">Tu foto se analiza en tu dispositivo y no se envía a ningún sitio.</p>
+    </div>
+
+    <div class="fit-work" id="fitWork" hidden>
+      <div class="fit-canvas"><svg id="fitSvg" role="img" aria-label="Foto de tu prenda para marcar medidas"></svg></div>
+      <div class="fit-side">
+        <p class="fit-step" id="fitStep"></p>
+        <ol class="fit-list" id="fitList"></ol>
+        <div class="fit-result" id="fitResult" hidden></div>
+        <div class="fit-actions">
+          <button class="link" id="fitUndo" type="button">Deshacer punto</button>
+          <button class="link" id="fitRestart" type="button">Usar otra foto</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <div class="toast" id="toast" role="status"></div>
 
